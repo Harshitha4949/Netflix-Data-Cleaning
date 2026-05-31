@@ -119,4 +119,4 @@ A cleaned and standardized Netflix dataset ready for exploratory data analysis a
 
 ## Author
 
-**Vivek Vardhan Gubbala**
+**Poluru Harshitha**
